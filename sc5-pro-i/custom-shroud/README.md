@@ -14,4 +14,6 @@ https://github.com/user-attachments/assets/7ef3f895-c506-47e1-9cbf-dfe90b39894c
 
 ISSUES:
 
-At least three of the screws are not possible to screw in due to the fan itself blocking any way of doing so. The suggested fix for this is to modify the shroud and get new, far shorter screws for those. Though the shroud shape will make even screwing in a short screw quite difficult. Really the screw holes should be on the outside of the shroud, not the inside. Again, improvements are welcome!
+- At least three of the screws are not possible to screw in due to the fan itself blocking any way of doing so. The suggested fix for this is to modify the shroud and get new, far shorter screws for those. Though the shroud shape will make even screwing in a short screw quite difficult. Really the screw holes should be on the outside of the shroud, not the inside. Again, improvements are welcome!
+
+- The shroud's circular hole in which the Infinity fan goes could probably be 1mm or so smaller in diameter. Right now it fits well enough but it could get knocked out of place (which would cause certainly cause your miner to overheat - and these are VERY SENSITIVE HASHBOARDS in that regard - so please be careful.)
